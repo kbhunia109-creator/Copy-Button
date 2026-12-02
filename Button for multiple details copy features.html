@@ -1,0 +1,18 @@
+<button onclick="copyDetails(this)" style="background:#0b6e4f;color:#fff;padding:12px 24px;border:none;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;">📋 Copy Bank Details</button>
+
+<script>
+function copyDetails(btn) {
+  var details =
+    "Account Name: Demo Name\n" +
+    "Account Number: 123456789012\n" +
+    "IFSC Code: SBIN0014036\n" +
+    "Bank Name: Statet Bank Of India\n" +
+    "Branch: Bakkhali";
+
+  navigator.clipboard.writeText(details).then(function () {
+    var oldText = btn.innerHTML;
+    btn.innerHTML = "✅ Copied!";
+    setTimeout(function () { btn.innerHTML = oldText; }, 2000);
+  });
+}
+</script>  // Change each and every variable name
